@@ -14,6 +14,10 @@ Small teams that track work in spreadsheets and chat lose track of **who is doin
 2. Everyone knows which tasks are theirs and when they're due.
 3. Late tasks are easy to spot.
 
+## Demo
+
+https://github.com/user-attachments/assets/82cf3683-4aff-42cb-b386-fca0e0733761
+
 ## MVP features
 
 The MVP is the smallest version where a team can **create a project, assign tasks, discuss them, move them through the statuses and see what's late**.
